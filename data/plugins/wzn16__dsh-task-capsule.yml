@@ -2,5 +2,5 @@ url: https://github.com/wzn16/dsh-task-capsule
 name: wzn16/dsh-task-capsule
 category: ui
 description:
-  en: 'Session-header task capsule and persistent task ledger: run states, click-to-jump, grouped recent sessions, completion/approval alerts with synthesized sound, wait-time stats, project filtering, and optional webhooks (DingTalk, Feishu, ntfy).'
-  zh: '会话 header 常驻任务胶囊与持久任务账本：运行状态、点击跳转、会话聚合下拉、完成/确认/选项提醒与合成提示音，并记录等待耗时、支持项目筛选与可选 webhook（钉钉/飞书/ntfy）。'
+  en: 'Task capsule and persistent ledger for DSH sessions: run states, click-to-jump, completion/approval alerts, wait-time stats, project filtering, optional webhooks, and an experimental notification inbox (off by default).'
+  zh: 'DSH 会话任务胶囊与持久任务账本：运行状态、点击跳转、完成/等待提醒、等待耗时统计、项目筛选与可选 webhook，另有默认关闭的实验性通知收件箱。'
